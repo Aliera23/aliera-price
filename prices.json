@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 12:51:40",
+  "updated_at": "2026-12-28 13:55:03",
   "timezone": "Europe/Moscow",
   "currency": "RUB",
   "source": "https://aliera23.ru/catalog",
@@ -2403,6 +2403,7 @@
       "brand": "GRAND LINE",
       "descr": "1 шт / 3 м / 0,5 мм",
       "url": "https://aliera23.ru/catalog/tproduct/853628313332-profil-potolochnii-pp-60h27-3m-05-mm-gra",
+      "old_price": 290.0,
       "editions": [
         {
           "uid": "853628313332",
@@ -2420,6 +2421,7 @@
       "brand": "GRAND LINE",
       "descr": "",
       "url": "https://aliera23.ru/catalog/tproduct/597369350602-profil-potolochnii-napravlyayuschii-ppn",
+      "old_price": 190.0,
       "editions": [
         {
           "uid": "597369350602",
@@ -2437,6 +2439,7 @@
       "brand": "GRAND LINE",
       "descr": "",
       "url": "https://aliera23.ru/catalog/tproduct/821282123962-profil-stenovoi-napravlyayuschii-pn-2-50",
+      "old_price": 325.0,
       "editions": [
         {
           "uid": "821282123962",
@@ -2454,6 +2457,7 @@
       "brand": "GRAND LINE",
       "descr": "",
       "url": "https://aliera23.ru/catalog/tproduct/546773161882-profil-stenovoi-stoechnii-ps-2-50h50-3m",
+      "old_price": 390.0,
       "editions": [
         {
           "uid": "546773161882",
